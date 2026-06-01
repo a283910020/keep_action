@@ -1,0 +1,45 @@
+# Keep原始数据（太大不入库，本地link）
+*.mp4
+*.jpg
+*.png
+*.gif
+
+# 骨骼数据库（生成的数据）
+data/skeleton_db/
+*.npy
+*.pkl
+
+# 模型权重
+*.pth
+*.onnx
+*.bin
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+outputs/
+
+# Config中的敏感信息（如有）
+config.local.yaml

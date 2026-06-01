@@ -1,0 +1,10 @@
+torch>=1.8
+mmcv-full
+mmdet
+mmpose
+opencv-python
+numpy
+fastdtw
+scikit-learn
+pyyaml
+text2vec-chinese

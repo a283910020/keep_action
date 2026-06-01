@@ -1,0 +1,26 @@
+project:
+  name: keep_action
+  description: Keep动作骨骼序列匹配系统
+
+data:
+  keep_data_dir: /home/cc/Desktop/keep_data/data
+  skeleton_db_dir: data/skeleton_db
+  video_ext: .mp4
+  image_ext: .jpg
+
+pose:
+  estimator: mmpose
+  model: hrnet_w32_coco_17k
+  confidence_threshold: 0.3
+  keypoints: 17
+
+matching:
+  skeleton_weight: 0.7
+  text_weight: 0.3
+  dtw_method: fastdtw
+  top_k_skeleton: 50
+  top_k_final: 5
+
+text:
+  method: text2vec
+  model_name: shibing624/text2vec-base-chinese
